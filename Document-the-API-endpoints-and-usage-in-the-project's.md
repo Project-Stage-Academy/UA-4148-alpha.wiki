@@ -40,3 +40,19 @@ _response format:_
     "password": e.message
 }
 ```
+
+_route:_ `users/validate-reset-token` \
+_expected request:_ `email`, `token` \
+_response format:_
+```
+{
+    "valid": True,
+    "message": "Token is valid"
+}
+```
+
+```
+{
+    "detail": "Invalid email or token."
+}
+```
