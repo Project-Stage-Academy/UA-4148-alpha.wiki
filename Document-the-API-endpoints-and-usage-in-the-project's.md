@@ -13,7 +13,9 @@ _response format:_
     "message": "If the email exist, a reset link has been send."
 }
 ```
+
 ```
 {
     "detail": "Invalid email or token."
-}```
+}
+```
