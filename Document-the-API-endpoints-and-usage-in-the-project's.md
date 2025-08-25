@@ -56,3 +56,8 @@ _response format:_
     "detail": "Invalid email or token."
 }
 ```
+
+###  API endpoints:
+ - Startup
+ - Project
+ - ...
