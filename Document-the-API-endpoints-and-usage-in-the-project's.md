@@ -58,13 +58,18 @@ _response format:_
 ```
 
 ###  API endpoints:
-- Users:
- - Registration: http://localhost:8000/users/register/
- - Login: http://127.0.0.1:8000/api/users/login/
- - Get token: http://localhost:8000/api/token/
- - Refresh token: http://localhost:8000/api/token/refresh/
- - Logout: http://localhost:8000/api/logout/
-- Startup
+* > 
+* Users:
+  > Registration: http://localhost:8000/users/register/
+
+  > Login: http://127.0.0.1:8000/api/users/login/
+
+  > Get token: http://localhost:8000/api/token/
+
+  > Refresh token: http://localhost:8000/api/token/refresh/
+
+  > Logout: http://localhost:8000/api/logout/
+* Startup
 - Project
  - Get projects by Investor: http://127.0.0.1:8000/api/projects/
  - ...
