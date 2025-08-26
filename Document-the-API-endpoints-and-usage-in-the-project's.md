@@ -70,6 +70,8 @@ _response format:_
 
   > Logout: http://localhost:8000/api/logout/
 * Startup
-- Project
- - Get projects by Investor: http://127.0.0.1:8000/api/projects/
+* Project
+
+  > Get projects by Investor: http://127.0.0.1:8000/api/projects/
+
  - ...
