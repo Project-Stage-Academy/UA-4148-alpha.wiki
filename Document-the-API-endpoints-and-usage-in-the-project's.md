@@ -74,4 +74,17 @@ _response format:_
 
   > Get projects by Investor: http://127.0.0.1:8000/api/projects/
 
- - ...
+* Chat
+
+  > [GET] Returns rooms where the authenticated user is a participant: http://127.0.0.1:8000/api/rooms/
+
+  > [GET] Retrieve details of a specific room: http://127.0.0.1:8000/api/rooms/{room_id}/
+
+  > [GET] Fetch latest messages in a room (default: 50). 
+    Messages are ordered ascending by timestamp: http://127.0.0.1:8000/api/rooms/{room_id}/messages/?limit=50
+
+  > [POST] Marks all unread messages in the room as read (except those sent by current user): http://127.0.0.1:8000/api/rooms/{room_id}/read/
+
+
+
+
