@@ -80,11 +80,10 @@ _response format:_
 
   > [GET] Retrieve details of a specific room: http://127.0.0.1:8000/api/rooms/{room_id}/
 
-  > [GET] Fetch latest messages in a room (default: 50). 
-    Messages are ordered ascending by timestamp: http://127.0.0.1:8000/api/rooms/{room_id}/messages/?limit=50
+  > [GET] Fetch latest messages in a room (default: 50). Messages are ordered ascending by timestamp: http://127.0.0.1:8000/api/rooms/{room_id}/messages/?limit=50
 
   > [POST] Marks all unread messages in the room as read (except those sent by current user): http://127.0.0.1:8000/api/rooms/{room_id}/read/
 
-
+  > [POST] Sends a message to an existing room. If no room exists, one may be auto-created (depending on business rules: investors can start conversations): http://127.0.0.1:8000/api/messages/
 
 
